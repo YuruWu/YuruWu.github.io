@@ -2,10 +2,195 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HW3</title>
+    <title>Home|Menu</title>
+    <style>
+        body{
+            margin:0;
+            padding:0;
+            width:850px;
+        }
+        
+        header{
+            padding-top:15px;
+            text-align: center;
+            font-size: 29px;
+            font-family:Georgia;
+            font-weight: bold;
+            color:#08007D;
+            margin-right: 40px;
+            
+        } 
+        ul{
+            background-color: #FAEBD7;
+        }
+        li{
+            display: inline-block;
+            margin-top: 5px;
+            margin-bottom: 10px;
+            margin-left:7px;
+            font-size: 15px;
+        }
+        #home{
+            margin-left:26px;
+        }
+        .feature{
+            background-attachment: fixed;
+            background-image: url("https://imagesvc.meredithcorp.io/v3/mm/image?url=https%3A%2F%2Fstatic.onecms.io%2Fwp-content%2Fuploads%2Fsites%2F9%2F2019%2F01%2Fopentable-scenic-restaurants-marine-room-FT-BLOG0818.jpg");
+            background-size: 800px 550px;
+            overflow:hidden;
+            background-repeat: no-repeat;
+            height:400px;
+            margin-top:30px;
+            margin-left:75px;
+            margin-right:75px;
+            position: relative;
+        }
+
+        p.text{
+            font-size: 40px;
+            padding-top:90px;
+            padding-left:40px;
+            font-family: Georgia;
+            font-weight:500;
+            text-align: center; 
+            color:#FDF7DB;
+            
+        }
+        .button{
+            background-color:white;
+            border-style:double;
+            border-color: black;
+            position: absolute;
+            right:100px; 
+            top:203px;
+            cursor: pointer;
+            color: black;
+            padding: 6px 10px;
+            text-align: center;
+        }
+
+        .intro{
+            color:#7D0C72;
+            font-size: 20px;
+            text-decoration-color: #7D0C72;
+            text-align: center;
+            text-decoration-line: underline;
+            text-decoration-style: double;
+            font-family:"Comic Sans MS";
+            font-weight: bold;
+            margin-left:40px;
+            margin-top:30px;
+        }
+
+        .left{
+            width: 425px;
+            height:250px;
+            float:left;
+            margin-bottom: 65px;
+        }
+       .left img{
+            border-style: solid;
+            border-color: #FFE4E2;
+            border-width: 10px;
+            height: 100%;
+            width: 77%;
+            margin-left: 75px;
+        }
+
+        .right{
+            width:425px;
+            height:250px;
+            float: right;
+            margin-bottom: 65px;
+
+        }
+        .right img{
+            border-style: solid;
+            border-color: #A7DBE7;
+            border-width: 10px;
+            height: 100%;
+            width:77%;
+        }
+        .textP{
+            font-family: "Times New Roman";
+            display: table;
+            margin-left: 70px;
+            margin-right: 63px;
+            width: 34%;
+        }
+        .content{
+            display: table-cell;
+            line-height: 100%;
+            vertical-align: middle;
+        }
+        first{
+            color: #2A4E98;
+            font-weight: bolder;
+        }
+       
+    </style>
 </head>
 <body>
-    My HW3
+    <header>Trojan Café</header>
+    <ul>
+        <li id="home"><a href="d3fzy.html">Home</a></li>
+        <li><a href="#Italian">Italian</a></li>
+        <li><a href="#Indian">Indian</a></li>
+        <li><a href="#Japanese">Japanese</a></li>      
+        <li><a href="#Desserts">Desserts</a></li>
+        <li><a href="index.html">About</a></li>
+        <li><a href="index.html">Contact</a></li>
+    </ul>
+    <div class="feature">
+        <p class="text">Enjoy the Scenic View!!</p>
+        <button class="button">Book Your Reservation</button>        
+    </div>
+    
+    <section class="cuisines">
+        <div>
+            <div class="intro">
+                <p>Explore Our Delicious Cuisines</p>
+            </div>
+            <div class="foodAndDiscribe">
+                <div class="left">
+                    <img src="https://fondue.bg/wp-content/uploads/2019/09/italiancuisine.jpg" alt="Italian Cuisine">
+                </div>
+                <div class="right textP">
+                    <div class="content" id="Italian"><first>Italy's finest:</first><br> From our Lasagna to our Protein Penne, we have delicious options for every taste!</div>    
+                </div>
+            </div>
+            <div class="foodAndDiscribe">
+                <div class="left textP">
+                    <div class="content" id="Indian"><first>India's Flavors:</first><br>
+                     Our dishes are blended with masterful savory spices</div>
+                </div>
+                <div class="right">
+                    <img src="https://www.nydailynews.com/resizer/5tpt1UexLejYzkm3SE6pv7gs5H0=/1200x0/center/middle/arc-anglerfish-arc2-prod-tronc.s3.amazonaws.com/public/PTHIHN5WMZEFDFLF5YRQCOQVMY.jpg" alt="Indian Cuisine">
+                </div>
+            </div>
+            <div class="foodAndDiscribe">
+                <div class="left">
+                         <img src="https://www.agoda.com/wp-content/uploads/2018/07/Experience-Tokyo_food-and-drink_Sushi_Japan.jpg" alt="Japanese Cuisine">
+                </div>
+                <div class="right textP">
+                        <div class="content" id="Japanese"><first>Japanese Cuisine:</first><br>
+                            Delicious dining opitions from Sake to Sushi
+                        </div>
+                </div>
+            </div>
+            <div class="foodAndDiscribe">
+                <div class="left textP">
+                        <div  class="content" id="Desserts"><first>Desserts:</first><br>
+                            From Italian Tiramisu to Indian Gulab Jamun
+                        </div>
+                    
+                </div>
+                <div class="right">
+                         <img src="https://cdn1.matadornetwork.com/blogs/1/2018/05/shutterstock_758819113-1200x853.jpg" alt="Desserts">
+                </div>
+            </div>
+        </div>
+    </section>
+
 </body>
 </html>
